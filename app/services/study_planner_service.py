@@ -6,8 +6,8 @@ from app.models.study_planner_model import study_planner_model
 from app.utils.services.huggingface_service import (
     generate_with_huggingface  
 )
-from app.utils.services.gemini_service import (    #change 267 line
-    generate_with_gemini
+from app.utils.services.openai_service import (    #change 267 line
+    generate_with_openrouter
 )
 
 
@@ -264,7 +264,7 @@ Learning → Practice → Revision → Testing
 
     try:
 
-        response = generate_with_huggingface(
+        response = generate_with_openrouter(
             prompt
         )
 
