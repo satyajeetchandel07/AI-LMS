@@ -2,6 +2,9 @@ import json
 
 from app.utils.services.huggingface_service import generate_with_huggingface
 
+from app.utils.services.openai_service import generate_with_openrouter
+
+
 
 async def generate_quiz_service(data):
 
@@ -49,7 +52,7 @@ Return ONLY this JSON format:
 }}
 """
 
-    response = generate_with_huggingface(prompt)
+    response = generate_with_openrouter(prompt)
 
     try:
         quiz = json.loads(response)
