@@ -38,30 +38,3 @@ def generate_with_openrouter(prompt: str):
     return response.choices[0].message.content
 
 
-# import os
-# from dotenv import load_dotenv
-# from openai import OpenAI
-
-# load_dotenv()
-
-# api_key = os.getenv("ROUTER_TOKEN")
-
-# client = OpenAI(
-#     base_url="https://openrouter.ai/api/v1",
-#     api_key=api_key
-# )
-
-
-# def generate_with_openrouter(prompt):
-
-#     response = client.chat.completions.create(
-#         model="openrouter/free",
-#         messages=[
-#             {
-#                 "role": "user",
-#                 "content": prompt
-#             }
-#         ]
-#     )
-
-#     return response.choices[0].message.content
